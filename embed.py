@@ -4,7 +4,7 @@ import pandas as pd
 import os
 import tiktoken
 from openai import OpenAI
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 from dotenv import load_dotenv
 from time import time
 import requests
