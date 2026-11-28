@@ -9,5 +9,5 @@ typing
 fastapi
 uvicorn
 tiktoken
-langchain
+langchain-text-splitters
 requests
