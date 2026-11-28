@@ -35,7 +35,7 @@ def distances_from_embeddings(
 def create_context(question, df, max_len=max_length):
   # Automatically detect the primary column
   exclude_cols = {'embeddings', 'n_tokens', 'distances'}
-  text_cols = [col for col in df.columns if df[col].dtype == object and col not in exclude_cols]
+  text_cols = [col for col in df.columns if pd.api.types.is_string_dtype(df[col]) and col not in exclude_cols]
   if not text_cols:
       raise ValueError("No suitable text column found in DataFrame!")
   primary_col = text_cols[0]
